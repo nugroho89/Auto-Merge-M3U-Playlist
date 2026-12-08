@@ -141,30 +141,57 @@ https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8
 https://drive.google.com/uc?id=1wxnTMqAWI4x7eRk3RpQOy0j6rtaRYiAO
 #EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/rirfjfy.png" tvg-id="",S E G E R A
 https://drive.google.com/uc?id=18F2losryNV3tVknuCtDocOiXo-jlfbWJ
-#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/n3VwqtR.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",15:30 WIB Persiku Kudus vs Sumsel United
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/D5j7pGA.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",15:30 WIB PSM Makassar vs Persik Kediri
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x00-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/tUDg0IC.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",18:00 WIB  AEK U19 vs Galatasaray U19
 #EXTVLCOPT:http-referrer=https://sk.mediastation.live/
 https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8
-#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/0q7TcOO.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",20:00 WIB Japan U17 vs France U17
-#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
-https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8
-#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/0q7TcOO.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",21:00 WIB Italy U17 vs Brazil U17
-#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
-https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8
-#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/0q7TcOO.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",22:00 WIB Mali U17 vs Senegal U17
-#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
-https://wtyi0525.edgemaxcdn.org/live/x31-hd-1111/playlist.m3u8
-#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/0q7TcOO.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",23:00 WIB Spain U17 vs Argentina U17
-#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
-https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8
-#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/rnUcmIz.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",00:30 WIB Venezia vs Sassuolo
-#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
-https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8
-#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/rnUcmIz.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",02:45 WIBFiorentina vs Cagliari
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/tUDg0IC.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",18:00 WIB Barcelona U19 vs Manchester City U19
 #EXTVLCOPT:http-referrer=https://sk.mediastation.live/
 https://wtyi0525.edgemaxcdn.org/live/x2-hd-1111/playlist.m3u8
-#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/rnUcmIz.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",03:00 WIB Sevilla vs Malaga
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/D5j7pGA.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",19:00 WIB Isen Mulang vs Persija
 #EXTVLCOPT:http-referrer=https://sk.mediastation.live/
-https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8
+https://wtyi0525.edgemaxcdn.org/live/x2-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/tUDg0IC.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",20:00 WIB Napoli U19 vs Club Brugge U19
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x00-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/tUDg0IC.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",20:00 WIB AS Roma U19 vs Sporting CP U19
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/tUDg0IC.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",21:00 WIB Manchester Utd U19 vs RB Leipzig U19
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x31-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/tUDg0IC.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",22:00 WIB Bayern U19 vs Slavia Prague U19
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/KHVGyJW.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",23:00 WIB Al Gharafa vs Al Nassr
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/Ox5lbnv.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",00:45 WIB Viking vs Feyenoord
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x2-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/Ox5lbnv.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",03:00 WIB  AS Roma vs Sporting CP
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/Ox5lbnv.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",03:00 WIB Barcelona vs Manchester City
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/Ox5lbnv.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",03:00 WIB Aston Villa vs PSG
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x31-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/Ox5lbnv.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",03:00 WIB AEK Athens vs Galatasaray
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x00-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/Ox5lbnv.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",03:00 WIB Napoli vs Club Brugge KV
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x2-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/Ox5lbnv.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",03:00 WIB Manchester Utd vs RB Leipzig
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8
+#EXTINF:-1 group-title="⏯ || LIVE EVENT HARI INI" tvg-logo="https://imgur.com/Ox5lbnv.png" tvg-id="" http-referrer="https://sk.mediastation.live/" referrer="https://sk.mediastation.live/",03:00 WIB Bayern Munich vs Slavia Prague
+#EXTVLCOPT:http-referrer=https://sk.mediastation.live/
+https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8
 error code: 1042
 #EXTINF:-1 tvg-id="ANTV.id" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/antv.png?raw=true" group-title="Indonesia",ANTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64)
